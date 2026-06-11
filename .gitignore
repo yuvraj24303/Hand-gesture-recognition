@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDEs
+.vscode/
+.idea/
+*.suo
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Large model training data (optional — remove these lines if you want to track them)
+# model/keypoint_classifier/keypoint.csv
+# model/point_history_classifier/point_history.csv
+
+# HDF5 model files (large; .tflite and .keras are preferred)
+*.hdf5
+
+# Logs
+*.log
+logs/
